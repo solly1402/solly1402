@@ -68,7 +68,7 @@
     <text x="24" y="316" clip-path="url(#c3)"><tspan class="u">solly1402@github</tspan>:<tspan class="p">~</tspan>$ cat today_confession.txt</text>
   </g>
   <g opacity="0"><set attributeName="opacity" to="1" begin="8s" fill="freeze"/>
-    <text id="confession" x="24" y="344" class="y">&gt; Deleted node_modules. Felt like a senior dev.</text>
+    <text id="confession" x="24" y="344" class="y">&gt; I said &quot;make it work&quot; 12 times. It finally worked.</text>
   </g>
 
   <!-- L4: motto -->
